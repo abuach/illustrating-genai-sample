@@ -1,0 +1,16 @@
+/* MyST Theme Options */
+
+:root {
+  --cite-group-open: '[';
+  --cite-group-close: ']';
+}
+
+/* User Provided Stylesheet */
+
+/* Project sample: the label banner takes the cover's navy, cream and orange. */
+.myst-banner { background: #18224A !important; }
+.myst-banner, .myst-banner * { color: #FBF3E2 !important; }
+.myst-banner a, .myst-banner a * { color: #F9A67C !important; }
+
+/* Wrap long model replies so nothing runs off the page. */
+.myst-jp-stream-output { white-space: pre-wrap !important; overflow-wrap: anywhere; }

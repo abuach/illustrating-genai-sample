@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="https://abuach.github.io/illustrating-genai-sample/sitemap_style.xsl" ?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://abuach.github.io/illustrating-genai-sample</loc>
+  </url>
+  <url>
+    <loc>https://abuach.github.io/illustrating-genai-sample/about</loc>
+  </url>
+  <url>
+    <loc>https://abuach.github.io/illustrating-genai-sample/contents</loc>
+  </url>
+  <url>
+    <loc>https://abuach.github.io/illustrating-genai-sample/front</loc>
+  </url>
+  <url>
+    <loc>https://abuach.github.io/illustrating-genai-sample/intro</loc>
+  </url>
+</urlset>

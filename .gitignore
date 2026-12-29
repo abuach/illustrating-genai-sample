@@ -1,0 +1,5 @@
+.DS_Store
+# MyST's working files; the finished site is in docs/
+_build/
+# cover ideas still being chosen between
+cover/drafts/

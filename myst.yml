@@ -1,0 +1,30 @@
+# The online project sample of Illustrating Generative AI.
+# Built by build.py, which generates chapters/ and references.bib from the book.
+version: 1
+project:
+  title: "Illustrating Generative AI: Project Sample"
+  description: >
+    A free project sample of Illustrating Generative AI by Chiké Abuah:
+    the preface and Chapter 1.
+  authors:
+    - name: Chiké Abuah
+  copyright: "© 2026 Chiké Abuah. No reuse rights apply."
+  thumbnail: cover/cover.png
+  bibliography:
+    - references.bib
+  toc:
+    - file: index.md
+    - file: about.md
+    - file: contents.md
+    - file: chapters/front.ipynb
+    - file: chapters/intro.ipynb
+site:
+  # pinned: the newest theme that works with the installed mystmd (1.10.1)
+  template: https://github.com/jupyter-book/myst-theme/releases/download/myst-to-react%401.4.1/book-theme.zip
+  parts:
+    banner: banner.md
+  options:
+    logo_text: Project Sample
+    style: style.css
+    numbered_references: true
+    hide_myst_branding: true
